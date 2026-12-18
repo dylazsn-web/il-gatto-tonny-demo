@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Il Gatto Tonny · pizzería en Antofagasta</title>
+  <meta name="description" content="Il Gatto Tonny, pizzería y pastas en Antofagasta. Pizzas napolitanas artesanales, pastas y postres italianos. Vea la carta y arme su pedido por WhatsApp.">
+  <meta name="theme-color" content="#f0e8db">
+  <meta property="og:title" content="Il Gatto Tonny · pizzería en Antofagasta">
+  <meta property="og:description" content="Il Gatto Tonny, pizzería y pastas en Antofagasta. Pizzas napolitanas artesanales, pastas y postres italianos. Vea la carta y arme su pedido por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dylazsn-web.github.io/il-gatto-tonny-demo/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./img/sabor-1.webp" as="image" type="image/webp" fetchpriority="high">
+  <style>html:root{--vermelho:#b8231a;--vermelho-press:#9b1d16}</style>
+  <script type="module" crossorigin src="./assets/index-DMMYizn-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BVuRd76u.css">
+<style id="carta-css">
+.carta{padding:clamp(24px,4vh,48px) 0 clamp(8px,3vh,32px);color:var(--tinta)}
+.carta__t{font-size:clamp(40px,4vw+8px,84px);margin:0 0 8px}
+.carta__nota{font-size:var(--t-body);color:var(--tinta-2);max-width:62ch;margin:0 0 28px}
+.carta__grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:clamp(24px,3vw,56px);align-items:start}
+.cg{margin:0 0 34px}.cg__t{font-family:var(--f-display);font-weight:700;font-size:clamp(22px,1.4vw+14px,34px);margin:0 0 6px;color:var(--vermelho)}
+.cg__n{margin:0 0 12px;font-size:15px;color:var(--tinta-2)}
+.cl{list-style:none;margin:0;padding:0;border-top:1.5px solid rgba(21,17,14,.16)}
+.cr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:12px 0;border-bottom:1px solid rgba(21,17,14,.12);align-items:center}
+.cr__n{font-family:var(--f-text);font-weight:800;font-size:17px;margin:0}.cr__d,.cr__x{margin:2px 0 0;font-size:14.5px;color:var(--tinta-2);line-height:1.35}
+.cr__ops{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.op{display:flex;align-items:center;gap:10px;justify-content:flex-end;font-size:14.5px}
+.op__l b{font-weight:800}.op__s{display:inline-flex;align-items:center;gap:2px;border:1.5px solid rgba(21,17,14,.25);border-radius:99px;background:rgba(255,255,255,.35)}
+.op__s button{width:34px;height:34px;border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:var(--tinta);border-radius:99px}
+.op__s button:hover{background:rgba(21,17,14,.08)}
+.op__q{min-width:22px;text-align:center;font-weight:800}
+.mh{margin:0 0 18px;padding:16px;border:1.5px dashed rgba(21,17,14,.35);border-radius:14px;background:rgba(255,255,255,.3)}
+.mh__t{margin:0 0 4px;font-family:var(--f-text);font-weight:800;font-size:18px}.mh__d{margin:0 0 12px;font-size:14.5px;color:var(--tinta-2)}
+.mh__f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mh__f label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700}
+.mh__f select{font:inherit;font-weight:500;padding:9px 8px;border-radius:10px;border:1.5px solid rgba(21,17,14,.25);background:#fff9ee;color:var(--tinta);min-width:0;width:100%}
+.mh__go{grid-column:1/-1;font:inherit;font-weight:800;padding:11px 14px;border-radius:99px;border:0;background:var(--tinta);color:var(--creme);cursor:pointer}
+.mh__go:hover{background:var(--vermelho)}
+.ped{position:sticky;top:18px;padding:20px;border-radius:var(--radius);background:var(--kraft);color:var(--kraft-tinta)}
+.ped__t{font-family:var(--f-display);font-weight:700;font-size:26px;margin:0 0 10px}
+.ped__l{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.ped__l li{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.ped__l .ped__vacio{opacity:.75}
+.ped__l button{border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:13px;flex:none}
+.ped__m{border:0;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:6px;font-size:15px}.ped__m legend{font-weight:800;margin-bottom:4px;padding:0}
+.ped__tot{margin:6px 0 2px;font-weight:800;font-size:17px}.ped__nt{margin:0 0 14px;font-size:13.5px;min-height:1em}
+.ped__go{display:inline-flex}.ped__go[aria-disabled="true"]{opacity:.5;pointer-events:none}
+.ped__av{margin:12px 0 0;font-size:13px;font-weight:700}
+.cres blockquote{margin:0 0 14px;padding:0 0 0 14px;border-left:3px solid var(--vermelho)}.cres blockquote p{margin:0 0 4px;font-family:var(--f-serif);font-style:italic;font-size:18px;line-height:1.35}.cres cite{font-size:13px;color:var(--tinta-2);font-style:normal}
+@media (max-width:759px),(max-aspect-ratio:4/5){.carta__grid{grid-template-columns:minmax(0,1fr)}.ped{position:static}.mh__f{grid-template-columns:1fr}.cr{grid-template-columns:1fr}.cr__ops{align-items:stretch}.op{justify-content:space-between}}
+</style></head>
+<body class="is-loading">
+  <a class="skip" href="#pedido" data-go="pedido" data-focus=".opt__link">Ir al pedido</a>
+
+  <header class="nav" data-theme="claro">
+    <nav class="nav__links" aria-label="Secciones">
+      <a class="lnk" href="#cardapio" data-go="cardapio" data-focus=".plate-hit">Menú</a>
+      <a class="lnk" href="#forno" data-go="forno">Horno</a>
+      <a class="lnk" href="#carta">Carta</a>
+      <a class="lnk" href="#pedido" data-go="pedido" data-focus=".opt__link">Pedir</a>
+    </nav>
+    <p class="nav__hours">Atendiendo lunes a sábado, 12:00 a 22:00</p>
+  </header>
+
+  <main>
+    <!-- El escenario: un solo pin, del hero a la tarjeta de pedido. La pizza atraviesa todas las escenas. -->
+    <section class="film" id="topo" aria-label="Il Gatto Tonny: del horno a la caja">
+      <div class="stage">
+        <div class="stage__bg" aria-hidden="true"></div>
+
+        <!-- capas de atrás: la palabra, los nombres de los sabores y la ventana (horno, masa, caja) -->
+        <h1 class="word" data-rise><span class="word__in">GATTO</span></h1>
+
+        <div class="names" aria-hidden="true">
+          <p class="name" data-rise data-i="0"><span class="name__in">Puglia</span></p>
+          <p class="name" data-rise data-i="1"><span class="name__in">Doble pepperoni</span></p>
+          <p class="name" data-rise data-i="2"><span class="name__in">Capresse</span></p>
+          <p class="name" data-rise data-i="3"><span class="name__in">Di Bosco</span></p>
+          <p class="name" data-rise data-i="4"><span class="name__in">Toscana</span></p>
+        </div>
+
+        <div class="win" aria-hidden="true">
+          <div class="win__layer win__layer--forno"><img src="./img/forno.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--massa"><img src="./img/massa.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--kraft"></div>
+          <div class="win__layer win__layer--caixa"><img src="./img/caixa-base.webp" alt="" width="1200" height="1200" decoding="async"></div>
+          <i class="win__lip"></i>
+        </div>
+
+        <!-- la pizza: entera, en porciones y en el plato giratorio del menú -->
+        <div class="pz" aria-hidden="true">
+          <i class="pz__shadow"></i>
+          <div class="pz__body">
+            <img class="pz__whole" src="./img/sabor-1.webp" alt="" width="1400" height="1400" decoding="async">
+            <div class="pz__slices"></div>
+            <div class="pz__cuts"><i></i><i></i><i></i><i></i></div>
+            <i class="pz__fire"></i>
+          </div>
+        </div>
+
+        <div class="platter" aria-hidden="true">
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-1.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-2.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-3.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-4.webp" alt="" width="1400" height="1400" decoding="async"></div>
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-5.webp" alt="" width="1400" height="1400" decoding="async"></div>
+        </div>
+
+        <!-- capas del frente: la tapa de la caja y la tarjeta de pedido -->
+        <div class="lid" aria-hidden="true">
+          <div class="lid__flap">
+            <div class="lid__face lid__face--out"><span class="stamp">GATTO</span><i class="lid__shade"></i></div>
+            <div class="lid__face lid__face--in"><i class="lid__shade"></i></div>
+          </div>
+        </div>
+
+        <!-- textos de cada escena (entran y salen por hito) -->
+        <div class="loader" aria-hidden="true">
+          <p class="loader__count"><span class="loader__num" data-to="100">0</span>&nbsp;%</p>
+          <p class="loader__cap">calentando el horno</p>
+        </div>
+
+        <div class="hero">
+          <p class="hero__left side">Pizzas napolitanas<br>a la piedra, pastas<br>y postres italianos.</p>
+          <p class="hero__right side">Retiro, delivery<br>y consumo en el local<br><a class="lnk" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pida por WhatsApp</a></p>
+          <div class="cta-row"><a class="btn hero__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Hacer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+        </div>
+
+        <div class="corte">
+          <h2 class="corte__title title">Hecha para<br>compartir.</h2>
+          <p class="corte__text side">Pizzas napolitanas artesanales, medianas de 32&nbsp;cm.</p>
+        </div>
+
+        <section class="menu" id="cardapio" aria-label="Menú">
+          <h2 class="sr-only">Menú: 5 sabores</h2>
+          <button class="plate-hit" type="button" aria-label="Girar el plato al siguiente sabor"></button>
+          <ol class="menu__list">
+            <li class="flavor" data-i="0">
+              <h3 class="sr-only">Puglia</h3>
+              <p class="flavor__step">Sabor 1 de 5</p>
+              <p class="flavor__desc side">Carne mechada y chorizo artesanal argentino.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20pedir%20una%20pizza%20Puglia%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir puglia</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="1">
+              <h3 class="sr-only">Doble pepperoni</h3>
+              <p class="flavor__step">Sabor 2 de 5</p>
+              <p class="flavor__desc side">Doble pepperoni americano.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20pedir%20una%20pizza%20Doble%20pepperoni%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir doble pepperoni</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="2">
+              <h3 class="sr-only">Capresse</h3>
+              <p class="flavor__step">Sabor 3 de 5</p>
+              <p class="flavor__desc side">Queso di bùfala, tomate y albahaca.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20pedir%20una%20pizza%20Capresse%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir capresse</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="3">
+              <h3 class="sr-only">Di Bosco</h3>
+              <p class="flavor__step">Sabor 4 de 5</p>
+              <p class="flavor__desc side">Alcachofas, aceitunas verdes y pimentón rojo.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20pedir%20una%20pizza%20Di%20Bosco%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir Di Bosco</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+            <li class="flavor" data-i="4">
+              <h3 class="sr-only">Toscana</h3>
+              <p class="flavor__step">Sabor 5 de 5</p>
+              <p class="flavor__desc side">Queso de cabra, aceitunas verdes y pesto verde.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20pedir%20una%20pizza%20Toscana%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir toscana</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="forno" id="forno" aria-label="Horno">
+          <h2 class="forno__title title">Directo<br><em>del horno.</em></h2>
+          <p class="forno__text side">Vea la carta completa, arme su pedido y envíelo por WhatsApp.</p>
+        </section>
+
+        <section class="massa" aria-label="Masa">
+          <h2 class="massa__num" data-rise><span class="massa__in">A la piedra</span></h2>
+          <p class="massa__cap">en cada pizza</p>
+          <p class="massa__glass">Pizzas napolitanas artesanales a la piedra.</p>
+        </section>
+
+        <section class="order" id="pedido" aria-label="Pedido">
+          <div class="order__card">
+            <div class="order__head">
+              <span class="stamp order__stamp" aria-hidden="true">GATTO</span>
+              <h2 class="order__title title">¿Cómo prefiere<br>su pedido?</h2>
+            </div>
+            <ul class="order__opts">
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20pedir%20una%20pizza%20para%20delivery." target="_blank" rel="noopener">
+                  <span class="opt__name">Delivery</span>
+                  <span class="opt__desc">Escríbanos su pedido y su dirección por WhatsApp.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20pedir%20una%20pizza%20para%20retirar%20en%20el%20local." target="_blank" rel="noopener">
+                  <span class="opt__name">Para llevar</span>
+                  <span class="opt__desc">Pida por WhatsApp y retírelo en 14 de Febrero 2415.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt" id="reservas">
+                <a class="opt__link" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">
+                  <span class="opt__name">Pedir por WhatsApp</span>
+                  <span class="opt__desc">Arme su pedido con la carta y envíelo por WhatsApp.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <i class="stage__dim" aria-hidden="true"></i>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página: el espejo del hero. La palabra crece detrás de las colinas del grabado. -->
+  <footer class="rodape">
+    <div class="rodape__tear" aria-hidden="true"></div>
+    <div class="rodape__top">
+      <p class="rodape__lead title">Usted elige,<br>nosotros cocinamos.</p>
+      <a class="btn rodape__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Hacer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    
+    <section class="carta" id="carta" aria-labelledby="carta-t">
+      <h2 class="carta__t title" id="carta-t">Carta</h2>
+      <p class="carta__nota">Selección de la carta del local. Precio a confirmar por WhatsApp: el local informa el valor final.</p>
+      <div class="carta__grid">
+        <div class="carta__lista">
+      <section class="cg" aria-labelledby="cg-pizzas">
+        <h3 class="cg__t" id="cg-pizzas">Pizzas napolitanas</h3>
+        <p class="cg__n">Pizzas artesanales medianas de 32 cm.</p>
+        
+        <ul class="cl">
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza Di Bosco</h4><p class="cr__d">Salsa de tomate, mozzarella, alcachofas, aceitunas verdes, pimentón rojo y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o0" data-gr="pizzas" data-n="Pizza Di Bosco" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza Di Bosco ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza Di Bosco ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza Puglia</h4><p class="cr__d">Salsa de tomate, mozzarella, carne mechada, chorizo artesanal argentino y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o1" data-gr="pizzas" data-n="Pizza Puglia" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza Puglia ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza Puglia ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza doble pepperoni</h4><p class="cr__d">Salsa de tomate, mozzarella, doble pepperoni americano y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o2" data-gr="pizzas" data-n="Pizza doble pepperoni" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza doble pepperoni ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza doble pepperoni ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza hawaiana</h4><p class="cr__d">Salsa de tomate, mozzarella, jamón colonial, piña y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o3" data-gr="pizzas" data-n="Pizza hawaiana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza hawaiana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza hawaiana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza capresse</h4><p class="cr__d">Salsa de tomate, mozzarella, queso di bùfala, tomate, albahaca y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o4" data-gr="pizzas" data-n="Pizza capresse" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza capresse ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza capresse ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza il Tonny</h4><p class="cr__d">Salsa de tomate, mozzarella, pollo, aceitunas negras y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o5" data-gr="pizzas" data-n="Pizza il Tonny" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza il Tonny ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza il Tonny ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza Milano</h4><p class="cr__d">Salsa de tomate, mozzarella, salame italiano, longaniza artesanal y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o6" data-gr="pizzas" data-n="Pizza Milano" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza Milano ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza Milano ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza napolitana</h4><p class="cr__d">Salsa de tomate, mozzarella, tomate, jamón colonial y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o7" data-gr="pizzas" data-n="Pizza napolitana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza napolitana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza napolitana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza americana</h4><p class="cr__d">Salsa de tomate, mozzarella, jamón colonial, pollo, choclo y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o8" data-gr="pizzas" data-n="Pizza americana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza americana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza americana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza toscana</h4><p class="cr__d">Salsa de tomate, mozzarella, queso de cabra, aceitunas verdes, pesto verde y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o9" data-gr="pizzas" data-n="Pizza toscana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza toscana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza toscana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza Siena</h4><p class="cr__d">Salsa de tomate, mozzarella, costillar ahumado, pepperoni americano y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o10" data-gr="pizzas" data-n="Pizza Siena" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza Siena ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza Siena ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza Turin</h4><p class="cr__d">Salsa de tomate, mozzarella, carne mechada, costillar ahumado y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o11" data-gr="pizzas" data-n="Pizza Turin" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza Turin ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza Turin ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza Bella Italia</h4><p class="cr__d">Salsa de tomate, mozzarella di búfala, mix de cherry tomate, albahaca y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o12" data-gr="pizzas" data-n="Pizza Bella Italia" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza Bella Italia ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza Bella Italia ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza Portobello</h4><p class="cr__d">Salsa de tomate, mozzarella, champiñones al natural, tomate deshidratado, pesto de albahaca y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o13" data-gr="pizzas" data-n="Pizza Portobello" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza Portobello ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza Portobello ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza Margarita</h4><p class="cr__d">Salsa de tomate, mozzarella, albahaca y orégano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o14" data-gr="pizzas" data-n="Pizza Margarita" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza Margarita ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza Margarita ">+</button></span>
+            </div>
+          </div>
+        </li>
+        </ul>
+      </section>
+      <section class="cg" aria-labelledby="cg-pastas">
+        <h3 class="cg__t" id="cg-pastas">Pastas</h3>
+        
+        
+        <ul class="cl">
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti a la napolitana</h4><p class="cr__d">Salsa de tomate de la casa, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o15" data-gr="pastas" data-n="Spaghetti a la napolitana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti a la napolitana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti a la napolitana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Tagliatelle a la calabresa</h4><p class="cr__d">Pollo, crema, pesto rojo y verde, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o16" data-gr="pastas" data-n="Tagliatelle a la calabresa" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Tagliatelle a la calabresa ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Tagliatelle a la calabresa ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Carbonara</h4><p class="cr__d">Spaghetti, tocino ahumado, yema de huevo, crema, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o17" data-gr="pastas" data-n="Carbonara" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Carbonara ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Carbonara ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti Alfredo</h4><p class="cr__d">Jamón colonial, crema, huevo, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o18" data-gr="pastas" data-n="Spaghetti Alfredo" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti Alfredo ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti Alfredo ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Rigatoni mare rosso</h4><p class="cr__d">Camarón, salmón, vino blanco, salsa de tomate de la casa, crema, ajo e hinojo, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o19" data-gr="pastas" data-n="Rigatoni mare rosso" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Rigatoni mare rosso ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Rigatoni mare rosso ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti ragú</h4><p class="cr__d">Carne mechada, chorizo artesanal, cebolla, ajo, salsa de tomate de la casa, ají al natural, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o20" data-gr="pastas" data-n="Spaghetti ragú" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti ragú ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti ragú ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Lasaña clásica italiana</h4><p class="cr__d">Salsa de tomate de la casa, carne boloñesa, salsa bechamel y queso mozzarella gratinado.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o21" data-gr="pastas" data-n="Lasaña clásica italiana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Lasaña clásica italiana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Lasaña clásica italiana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti pollo a la genovese</h4><p class="cr__d">Pollo, champiñones al natural, crema, pesto verde, cebollín, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o22" data-gr="pastas" data-n="Spaghetti pollo a la genovese" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti pollo a la genovese ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti pollo a la genovese ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti boloñesa clásica italiana</h4><p class="cr__d">Carne boloñesa, salsa de tomate de la casa y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o23" data-gr="pastas" data-n="Spaghetti boloñesa clásica italiana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti boloñesa clásica italiana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti boloñesa clásica italiana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Tagliatelle cammarata</h4><p class="cr__d">Pollo, brócoli, champiñones al natural, crema, pesto rojo y verde, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o24" data-gr="pastas" data-n="Tagliatelle cammarata" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Tagliatelle cammarata ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Tagliatelle cammarata ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti amatriciana</h4><p class="cr__d">Tocino, ají natural, salsa de tomate de la casa, crema, vino blanco, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o25" data-gr="pastas" data-n="Spaghetti amatriciana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti amatriciana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti amatriciana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Rigatoni al forno</h4><p class="cr__d">Champiñones al natural, zapallo, brócoli, queso di bùfala, especias, salsa de tomate con mozzarella gratinada.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o26" data-gr="pastas" data-n="Rigatoni al forno" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Rigatoni al forno ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Rigatoni al forno ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Rigatoni a la Putanesca</h4><p class="cr__d">Salsa de pomodoro de la casa, aceitunas negras, anchoas, alcaparras, ají fresco, ajo, aceite de oliva, sal, pimienta y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o27" data-gr="pastas" data-n="Rigatoni a la Putanesca" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Rigatoni a la Putanesca ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Rigatoni a la Putanesca ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti a la Bùa</h4><p class="cr__d">Salsa de tomate de la casa, mix de cherry tomate, ajo, mozzarella di bùfala y albahaca.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o28" data-gr="pastas" data-n="Spaghetti a la Bùa" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti a la Bùa ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti a la Bùa ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pollo champiñones en salsa bechamel</h4><p class="cr__d">Spaghetti, salteado de pollo y champiñón, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o29" data-gr="pastas" data-n="Pollo champiñones en salsa bechamel" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pollo champiñones en salsa bechamel ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pollo champiñones en salsa bechamel ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Rigatoni Pizzicarella</h4><p class="cr__d">Tomates deshidratados, brócoli, champiñones al natural, pesto de albahaca, almendras, crema, vino blanco, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o30" data-gr="pastas" data-n="Rigatoni Pizzicarella" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Rigatoni Pizzicarella ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Rigatoni Pizzicarella ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti Zozzona</h4><p class="cr__d">Salsa de tomate de la casa, mini albóndigas, tocino, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o31" data-gr="pastas" data-n="Spaghetti Zozzona" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti Zozzona ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti Zozzona ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Canneloni al ragú</h4><p class="cr__d">Pasta rellena de carne mechada, con salsa de tomate de la casa, bañada en salsa bechamel y gratinada con queso mozzarella.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o32" data-gr="pastas" data-n="Canneloni al ragú" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Canneloni al ragú ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Canneloni al ragú ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Spaghetti a la Boscaiola</h4><p class="cr__d">Tocino ahumado, champiñones al natural, pesto de tomate deshidratado, crema, especias y queso parmesano.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o33" data-gr="pastas" data-n="Spaghetti a la Boscaiola" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Spaghetti a la Boscaiola ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Spaghetti a la Boscaiola ">+</button></span>
+            </div>
+          </div>
+        </li>
+        </ul>
+      </section>
+      <section class="cg" aria-labelledby="cg-acomp">
+        <h3 class="cg__t" id="cg-acomp">Acompañamientos</h3>
+        
+        
+        <ul class="cl">
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Bruschetta a la mozzarella</h4><p class="cr__d">Palitos de mantequilla al ajo y queso mozzarella.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o34" data-gr="acomp" data-n="Bruschetta a la mozzarella" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Bruschetta a la mozzarella ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Bruschetta a la mozzarella ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Garlic bread</h4><p class="cr__d">Palitos de mantequilla al ajo.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o35" data-gr="acomp" data-n="Garlic bread" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Garlic bread ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Garlic bread ">+</button></span>
+            </div>
+          </div>
+        </li>
+        </ul>
+      </section>
+      <section class="cg" aria-labelledby="cg-bebidas">
+        <h3 class="cg__t" id="cg-bebidas">Bebidas</h3>
+        
+        
+        <ul class="cl">
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Coca-Cola lata 350 ml</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o36" data-gr="bebidas" data-n="Coca-Cola lata 350 ml" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Coca-Cola lata 350 ml ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Coca-Cola lata 350 ml ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Coca-Cola Sin Azúcar lata 350 ml</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o37" data-gr="bebidas" data-n="Coca-Cola Sin Azúcar lata 350 ml" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Coca-Cola Sin Azúcar lata 350 ml ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Coca-Cola Sin Azúcar lata 350 ml ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Kem lata 350 ml</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o38" data-gr="bebidas" data-n="Kem lata 350 ml" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Kem lata 350 ml ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Kem lata 350 ml ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pap lata 350 ml</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o39" data-gr="bebidas" data-n="Pap lata 350 ml" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pap lata 350 ml ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pap lata 350 ml ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Limón Soda lata 350 ml</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o40" data-gr="bebidas" data-n="Limón Soda lata 350 ml" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Limón Soda lata 350 ml ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Limón Soda lata 350 ml ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Coca-Cola 1,5 L</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o41" data-gr="bebidas" data-n="Coca-Cola 1,5 L" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Coca-Cola 1,5 L ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Coca-Cola 1,5 L ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Coca-Cola Sin Azúcar 1,5 L</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o42" data-gr="bebidas" data-n="Coca-Cola Sin Azúcar 1,5 L" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Coca-Cola Sin Azúcar 1,5 L ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Coca-Cola Sin Azúcar 1,5 L ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Sprite 1,5 L</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o43" data-gr="bebidas" data-n="Sprite 1,5 L" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Sprite 1,5 L ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Sprite 1,5 L ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Sprite Sin Azúcar 1,5 L</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o44" data-gr="bebidas" data-n="Sprite Sin Azúcar 1,5 L" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Sprite Sin Azúcar 1,5 L ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Sprite Sin Azúcar 1,5 L ">+</button></span>
+            </div>
+          </div>
+        </li>
+        </ul>
+      </section>
+      <section class="cg" aria-labelledby="cg-postres">
+        <h3 class="cg__t" id="cg-postres">Postres</h3>
+        
+        
+        <ul class="cl">
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Tiramisú clásico italiano</h4><p class="cr__d">Galletas de champaña en café, queso mascarpone y cacao en polvo.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o45" data-gr="postres" data-n="Tiramisú clásico italiano" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Tiramisú clásico italiano ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Tiramisú clásico italiano ">+</button></span>
+            </div>
+          </div>
+        </li>
+        </ul>
+      </section>
+        </div>
+        <aside class="ped" id="carta-pedido" aria-label="Su pedido">
+          <h3 class="ped__t">Su pedido</h3>
+          <ul class="ped__l" id="ped-l"><li class="ped__vacio">Aún no agrega nada. Use + en la carta.</li></ul>
+          <fieldset class="ped__m"><legend>¿Cómo lo quiere?</legend>
+            <label><input type="radio" name="modo" value="retiro" data-txt="Lo retiro en el local (14 de Febrero 2415)." checked> Para retirar</label>
+            <label><input type="radio" name="modo" value="delivery" data-txt="Delivery: le escribo mi dirección por este chat."> Delivery</label>
+            <label><input type="radio" name="modo" value="local" data-txt="Lo consumo en el local."> Consumo en el local</label>
+          </fieldset>
+          <p class="ped__tot" id="ped-tot"></p>
+          <p class="ped__nt" id="ped-nt"></p>
+          <a class="btn ped__go" id="ped-go" href="#carta-pedido" aria-disabled="true"><span class="btn__pill">Enviar pedido por WhatsApp</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+          
+        </aside>
+      </div>
+    </section>
+    <div class="rodape__info">
+      <p><span class="rodape__k">Horario</span>Lunes a sábado, 12:00 a 22:00</p>
+      <p><span class="rodape__k">Dirección</span>14 de Febrero 2415, Antofagasta</p>
+      <p><span class="rodape__k">Pedidos</span><a class="lnk" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">+56 9 7692 6122</a></p>
+      <p><span class="rodape__k">Síganos</span><a class="lnk" href="https://www.instagram.com/ilgattotonny/" target="_blank" rel="noopener">Instagram</a><span class="rodape__sep" aria-hidden="true">·</span><a class="lnk" href="https://wa.me/56976926122?text=Hola%20Il%20Gatto%20Tonny%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <div class="rodape__scene">
+      <p class="rodape__word" data-rise aria-hidden="true"><span class="rodape__in">GATTO</span></p>
+      <img class="rodape__land" src="./img/gravura.webp" alt="Grabado de campos de trigo, plantas de tomate y una casa con horno de leña" width="2000" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="rodape__end">
+      <p>© 2026 Il Gatto Tonny · Fotos ilustrativas</p>
+      <a class="lnk" href="#topo" data-go="topo">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+<script id="carta-js">(()=>{
+const D={"wa":"56976926122","saludo":"Il Gatto Tonny","nombre":"Il Gatto Tonny","grupos":[{"id":"pizzas","items":[{"n":"Pizza Di Bosco","opts":[{"id":"o0","t":"","v":null}]},{"n":"Pizza Puglia","opts":[{"id":"o1","t":"","v":null}]},{"n":"Pizza doble pepperoni","opts":[{"id":"o2","t":"","v":null}]},{"n":"Pizza hawaiana","opts":[{"id":"o3","t":"","v":null}]},{"n":"Pizza capresse","opts":[{"id":"o4","t":"","v":null}]},{"n":"Pizza il Tonny","opts":[{"id":"o5","t":"","v":null}]},{"n":"Pizza Milano","opts":[{"id":"o6","t":"","v":null}]},{"n":"Pizza napolitana","opts":[{"id":"o7","t":"","v":null}]},{"n":"Pizza americana","opts":[{"id":"o8","t":"","v":null}]},{"n":"Pizza toscana","opts":[{"id":"o9","t":"","v":null}]},{"n":"Pizza Siena","opts":[{"id":"o10","t":"","v":null}]},{"n":"Pizza Turin","opts":[{"id":"o11","t":"","v":null}]},{"n":"Pizza Bella Italia","opts":[{"id":"o12","t":"","v":null}]},{"n":"Pizza Portobello","opts":[{"id":"o13","t":"","v":null}]},{"n":"Pizza Margarita","opts":[{"id":"o14","t":"","v":null}]}]},{"id":"pastas","items":[{"n":"Spaghetti a la napolitana","opts":[{"id":"o15","t":"","v":null}]},{"n":"Tagliatelle a la calabresa","opts":[{"id":"o16","t":"","v":null}]},{"n":"Carbonara","opts":[{"id":"o17","t":"","v":null}]},{"n":"Spaghetti Alfredo","opts":[{"id":"o18","t":"","v":null}]},{"n":"Rigatoni mare rosso","opts":[{"id":"o19","t":"","v":null}]},{"n":"Spaghetti ragú","opts":[{"id":"o20","t":"","v":null}]},{"n":"Lasaña clásica italiana","opts":[{"id":"o21","t":"","v":null}]},{"n":"Spaghetti pollo a la genovese","opts":[{"id":"o22","t":"","v":null}]},{"n":"Spaghetti boloñesa clásica italiana","opts":[{"id":"o23","t":"","v":null}]},{"n":"Tagliatelle cammarata","opts":[{"id":"o24","t":"","v":null}]},{"n":"Spaghetti amatriciana","opts":[{"id":"o25","t":"","v":null}]},{"n":"Rigatoni al forno","opts":[{"id":"o26","t":"","v":null}]},{"n":"Rigatoni a la Putanesca","opts":[{"id":"o27","t":"","v":null}]},{"n":"Spaghetti a la Bùa","opts":[{"id":"o28","t":"","v":null}]},{"n":"Pollo champiñones en salsa bechamel","opts":[{"id":"o29","t":"","v":null}]},{"n":"Rigatoni Pizzicarella","opts":[{"id":"o30","t":"","v":null}]},{"n":"Spaghetti Zozzona","opts":[{"id":"o31","t":"","v":null}]},{"n":"Canneloni al ragú","opts":[{"id":"o32","t":"","v":null}]},{"n":"Spaghetti a la Boscaiola","opts":[{"id":"o33","t":"","v":null}]}]},{"id":"acomp","items":[{"n":"Bruschetta a la mozzarella","opts":[{"id":"o34","t":"","v":null}]},{"n":"Garlic bread","opts":[{"id":"o35","t":"","v":null}]}]},{"id":"bebidas","items":[{"n":"Coca-Cola lata 350 ml","opts":[{"id":"o36","t":"","v":null}]},{"n":"Coca-Cola Sin Azúcar lata 350 ml","opts":[{"id":"o37","t":"","v":null}]},{"n":"Kem lata 350 ml","opts":[{"id":"o38","t":"","v":null}]},{"n":"Pap lata 350 ml","opts":[{"id":"o39","t":"","v":null}]},{"n":"Limón Soda lata 350 ml","opts":[{"id":"o40","t":"","v":null}]},{"n":"Coca-Cola 1,5 L","opts":[{"id":"o41","t":"","v":null}]},{"n":"Coca-Cola Sin Azúcar 1,5 L","opts":[{"id":"o42","t":"","v":null}]},{"n":"Sprite 1,5 L","opts":[{"id":"o43","t":"","v":null}]},{"n":"Sprite Sin Azúcar 1,5 L","opts":[{"id":"o44","t":"","v":null}]}]},{"id":"postres","items":[{"n":"Tiramisú clásico italiano","opts":[{"id":"o45","t":"","v":null}]}]}],"mitad":null};
+const $=(s,r=document)=>r.querySelector(s);const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const clp=v=>'$'+String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const q={};const halves=[];
+const lines=()=>{const L=[];$$('.op').forEach(o=>{const k=q[o.dataset.id]||0;if(k>0)L.push({k,txt:o.dataset.n+(o.dataset.t?' '+o.dataset.t.toLowerCase():''),v:o.dataset.v===''?null:+o.dataset.v,id:o.dataset.id});});
+ halves.forEach((h,i)=>L.push({k:1,txt:'Mitad y mitad '+h.t.toLowerCase()+': '+h.a+' + '+h.b,v:null,half:i}));return L;};
+function render(){
+ $$('.op').forEach(o=>{$('.op__q',o).textContent=q[o.dataset.id]||0;});
+ const L=lines();const ul=$('#ped-l');
+ ul.innerHTML=L.length?'':'<li class="ped__vacio">Aún no agrega nada. Use + en la carta.</li>';
+ L.forEach(l=>{const li=document.createElement('li');const sp=document.createElement('span');sp.textContent=(l.half!=null?'':l.k+' × ')+l.txt+(l.v!=null?' · '+clp(l.v*l.k):' · precio a confirmar');li.appendChild(sp);
+  const b=document.createElement('button');b.type='button';b.textContent='Quitar';b.addEventListener('click',()=>{if(l.half!=null){halves.splice(l.half,1);}else q[l.id]=0;render();});li.appendChild(b);ul.appendChild(li);});
+ const priced=L.filter(l=>l.v!=null);const unp=L.filter(l=>l.v==null);const tot=priced.reduce((s,l)=>s+l.v*l.k,0);
+ $('#ped-tot').textContent=L.length?(priced.length?'Total de referencia: '+clp(tot):'Total: a confirmar por WhatsApp'):'';
+ $('#ped-nt').textContent=L.length?(unp.length?(priced.length?'No incluye lo que dice «precio a confirmar». ':'')+'El local confirma el valor final.':'El local confirma el valor final.'):'';
+ const modo=$('input[name=modo]:checked');
+ const go=$('#ped-go');
+ if(!L.length){go.setAttribute('aria-disabled','true');go.href='#carta-pedido';go.removeAttribute('target');return;}
+ let t='Hola '+D.saludo+', quiero hacer este pedido:\n';
+ L.forEach(l=>{t+='- '+(l.half!=null?'':l.k+' x ')+l.txt+(l.v!=null?' ('+clp(l.v*l.k)+')':' (precio a confirmar)')+'\n';});
+ t+=(priced.length?'Total de referencia: '+clp(tot)+(unp.length?' más lo que está a confirmar':'')+'\n':'Total: a confirmar\n');
+ t+=modo?modo.dataset.txt+'\n':'';
+ t+='¿Me confirma el valor final?';
+ go.href='https://wa.me/'+D.wa+'?text='+encodeURIComponent(t);go.target='_blank';go.rel='noopener';go.removeAttribute('aria-disabled');
+}
+$$('.op').forEach(o=>{$('.op__p',o).addEventListener('click',()=>{q[o.dataset.id]=(q[o.dataset.id]||0)+1;render();});$('.op__m',o).addEventListener('click',()=>{q[o.dataset.id]=Math.max(0,(q[o.dataset.id]||0)-1);render();});});
+$$('input[name=modo]').forEach(r=>r.addEventListener('change',render));
+if(D.mitad){const g=D.grupos.find(x=>x.id===D.mitad.grupo);const names=g.items.filter(i=>!/mes/i.test(i.n)||D.mitad.conMes).map(i=>i.n);
+ ['#mh-a','#mh-b'].forEach(s=>{$(s).innerHTML=names.map(n=>'<option>'+n+'</option>').join('');});$('#mh-b').selectedIndex=Math.min(1,names.length-1);
+ $('#mh-add').addEventListener('click',()=>{const a=$('#mh-a').value,b=$('#mh-b').value;if(a===b){$('#ped-nt').textContent='Elija dos sabores distintos.';return;}halves.push({t:$('#mh-t').value,a,b});render();});}
+$$('a[href="#carta"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const y=$('#carta').getBoundingClientRect().top+scrollY-12;scrollTo({top:y,behavior:'smooth'});}));
+render();})();</script></body>
+</html>
